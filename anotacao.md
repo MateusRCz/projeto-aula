@@ -25,4 +25,15 @@ Podemos começar o projeto pelo cmd normal
 
 8. GitHub
 
-    
+    Caso de errado no envio do repo, podemos excluir a pasta oculta .git    
+
+
+9. Componentes
+    É importante colocarmos a primeira letra de minúscula
+
+10. Comando de visualizar a arvore de arquivos(PADRÃO DO WINDOWS)
+    tree /f
+
+
+
+Pasta Services controla o que vai ser exibido para o usuário.
