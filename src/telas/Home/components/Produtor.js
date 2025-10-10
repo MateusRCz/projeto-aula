@@ -13,7 +13,7 @@ export default function Produtor({nome, imagem, distancia, estrelas}) {
             <Text style={estilos.distancia}>{distancia}</Text>
         </View>
     </View>
-}
+}  
 
 const estilos = StyleSheet.create({
     cartao:{
