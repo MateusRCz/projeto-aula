@@ -3,10 +3,9 @@ import { View, StyleSheet} from "react-native";
 
 import Estrela from "./Estrela";
 
-
 export default function Estrelas({
     quantidade: quantidadeAntiga,
-    editavel = false, 
+    editavel = false,
     grande = false,
 }) {
     const [quantidade, setQuantidade] = useState(quantidadeAntiga);

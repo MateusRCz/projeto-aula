@@ -1,8 +1,7 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { TouchableOpacity, Image, StyleSheet } from "react-native";
 
-
-import estrela from "../assets/estrela.png"; 
+import estrela from "../assets/estrela.png";
 import estrelaCinza from "../assets/estrelaCinza.png"
 
 export default function Estrela({
@@ -36,5 +35,3 @@ const estilosFuncao = (grande) => StyleSheet.create({
         marginRight: 2, 
     }
 })
-
-
