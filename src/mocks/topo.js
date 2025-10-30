@@ -4,7 +4,7 @@
 // } Esse daqui é caso usasse ele direto
 
 const topo = {
-    boasVindas: "Olá, João!",
+    boasVindas: "Olá, Mateus!",
     legenda: "Encontre os melhores produtores",
 }
 
